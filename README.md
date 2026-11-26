@@ -14,6 +14,10 @@ A [Claude Code](https://claude.com/claude-code) skill that acts as an endurance 
 | `/coach workouts next week` | Puts the week's workouts in your watch calendar (Coros by default) | After the weekly review |
 | `/coach plan: <what changed>` | Updates the season plan after a test, illness or a missed week | When something changes |
 
+## See an example
+
+[Alex's season](example/README.md) shows the training files filled in for a made-up athlete.
+
 ## Setup
 
 You need Claude Code, in a terminal or in the Code tab of the Claude desktop app.
